@@ -2,10 +2,14 @@ package pages;
 
 import data.Constants;
 
+
+import lombok.extern.log4j.Log4j2;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
-import org.openqa.selenium.support.PageFactory;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
 
 public class LoginPage extends BasePage {
 
@@ -32,6 +36,7 @@ public class LoginPage extends BasePage {
 
     public void clickLoginButton() {
         loginButton.click();
+        log.info("Clicked on login button");
     }
 }
 

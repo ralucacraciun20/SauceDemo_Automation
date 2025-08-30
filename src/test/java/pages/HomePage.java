@@ -1,8 +1,12 @@
 package pages;
 
+import lombok.extern.log4j.Log4j2;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
 
 public class HomePage extends BasePage {
 
@@ -30,5 +34,6 @@ public class HomePage extends BasePage {
 
     public void clickCheckCart() {
         checkCartButton.click();
+        log.info("Clicked on cart button");
     }
 }
